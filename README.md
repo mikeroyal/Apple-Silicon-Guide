@@ -1291,6 +1291,14 @@ App Cleaner
 Infuse Video Player
 </p>
 
+[Destiny by Nandai Jewels](https://nandai.org) — a notarized native Swift 6 and Metal 3 macOS 15.0+ Apple Silicon studio delivering `78.62 tok/s` offline local AI (`112–168 ms` SwiftUI launch, `~399–421 MB` live GUI RSS; `13.97 ms` / `21.25 MB` binary cold-start probe), 1-Click OpenRouter Keychain PKCE, Official MCP Server (`io.github.karany97/destiny@2.0.0`), 12 zero-upload verification tools, and MIT release verifier (`karany97/destiny`).
+
+<p align="center">
+ <img src="https://raw.githubusercontent.com/karany97/destiny/main/assets/destiny_hero_banner_2560x800.png">
+  <br />
+  Destiny by Nandai Jewels
+</p>
+
 ## Secure & Privacy Focused Web Browsers
 
 [Back to the Top](#table-of-contents)
