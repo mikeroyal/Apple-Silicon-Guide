@@ -1291,6 +1291,8 @@ App Cleaner
 Infuse Video Player
 </p>
 
+[Native IPTV](https://nativetv.app/) is a native Apple Silicon SwiftUI 4K HDR media player for Mac, Apple TV, iPhone, and iPad supporting Plex, Jellyfin, Emby, SMB/NAS, WebDAV, M3U/XMLTV, and Xtream Codes with an AVPlayer and FFmpeg 9/dav1d dual engine and zero publisher servers.
+
 ## Secure & Privacy Focused Web Browsers
 
 [Back to the Top](#table-of-contents)
