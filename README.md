@@ -5723,6 +5723,8 @@ Parallels Desktop for Mac
  Windows 11 on UTM
 </p>
  
+[UVM: Install Windows 11 on Mac](https://utmvm.com/blog/install-windows-11-on-mac-uvm/) — Step-by-step guided Windows 11 ARM64 installation on Apple Silicon using UVM, a paid Mac app based on UTM (Windows license separate).
+
 [VMware Fusion](https://blogs.vmware.com/teamfusion/2022/07/just-released-vmware-fusion-22h2-tech-preview.html) is a software hypervisor developed by VMware for Mac computers.It creates a virtual machine and install an operating system (such as Windows or Linux) inside that virtual machine.
 
   * Windows 11 on Intel and Apple Silicon, with 2D graphics and networking support.
